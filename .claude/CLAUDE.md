@@ -1,5 +1,7 @@
 # CLAUDE.md
 
+- Codex and Cursor read `AGENTS.md` at the repo root. Claude reads `.claude/CLAUDE.md`. Keep those two files the same. This repo does not commit a `.cursor/` directory; local `.cursor/` is gitignored.
+- Project skills: Codex and Cursor use `.agents/skills/`; Claude uses `.claude/skills/`. Keep those copies in sync.
 - Plain text docs only — no build system, no tests, no package manager.
 - Prefer Unicode math characters over formal math expressions where possible, to avoid dual-format complexity:
   - Transpose: `ᵀ` (e.g. `Aᵀ`)
@@ -27,5 +29,6 @@
   >
   > Inside `ifdef::env-github[]` blocks, `$...$` inline math must **not** touch Chinese characters or Chinese punctuation — GitHub's MathJax parser will fail. Add a space between `$` and any adjacent Chinese character.
 
+- After editing math in a `.asc` file, run `python tools/check-math-expression.py <file.asc>` until it reports no errors.
 - Tool-call JSON truncation (Windows/Git Bash): when a Bash/Read/Edit/Write call fails with `InputValidationError: ... could not be parsed as JSON` and `You sent (first N of M bytes)` shows N < M, the cause is transport-layer truncation of the parameter, not a syntax error. It triggers when the argument contains Chinese or exceeds ~200 bytes. Do NOT retry with different quoting, heredoc, or `python -c` -- it truncates again. Instead Write a `.py` file (use `io.open(path, encoding="utf-8")` to dodge the GBK locale pitfall) and run `python script.py` as a pure-ASCII one-liner. Rule: if a Bash argument has Chinese or is > ~200 bytes, put it in a file.
 - Ephemeral agent helpers (one-off patches, snippet staging) go in `temp/`, not `tools/`. Keep `tools/` for durable utilities only.

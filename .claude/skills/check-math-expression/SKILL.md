@@ -11,7 +11,7 @@ description: |
 ## What It Does
 
 Runs `tools/check-math-expression.py` on `.asc` files to detect and auto-fix math
-formatting issues. Format rules are defined in [.claude/CLAUDE.md](.claude/CLAUDE.md).
+formatting issues. Format rules are defined in [AGENTS.md](../../../AGENTS.md) and [.claude/CLAUDE.md](../../../.claude/CLAUDE.md).
 
 ## Agent Workflow
 
@@ -52,7 +52,7 @@ Guard blocks with no math content.
 
 ### W002 — Unicode Candidates
 Simple inline math inside guards (e.g. `x^2`, `A^T`) that may be replaceable with
-Unicode per CLAUDE.md, avoiding dual-format guards entirely.
+Unicode per AGENTS.md, avoiding dual-format guards entirely.
 
 ### W003 — Prefer ```math over $$
 `$$...$$` block math inside `ifdef::env-github[]` is legal but not preferred.

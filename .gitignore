@@ -14,8 +14,8 @@
 # Codex
 .codex/
 
-# Cursor
-#.cursor/
+# Cursor (local IDE/plugins; project rules/skills use AGENTS.md and .agents/skills/)
+.cursor/
 
 # DS Store
 .DS_Store
