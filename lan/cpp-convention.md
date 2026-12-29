@@ -141,12 +141,23 @@
     - [建议] cpplint标准比较严格，可以保持代码风格的一致性
     - [建议] 可以添加少量的filter，让所有检查通过
 - Sanitizer
-	- https://github.com/google/sanitizers
-	- https://clang.llvm.org/docs/
+    - [建议] 建议在开发与 CI 阶段开启动态检测（注意 ASan、MSan、TSan 互斥，需分开构建）
+    - AddressSanitizer (内存越界/UAF): https://clang.llvm.org/docs/AddressSanitizer.html
+    - LeakSanitizer (内存泄漏): https://clang.llvm.org/docs/LeakSanitizer.html
+    - MemorySanitizer (未初始化内存): https://clang.llvm.org/docs/MemorySanitizer.html
+    - ThreadSanitizer (数据竞争/死锁): https://clang.llvm.org/docs/ThreadSanitizer.html
+    - UndefinedBehaviorSanitizer (未定义行为): https://clang.llvm.org/docs/UndefinedBehaviorSanitizer.html
+    - Hardware-assisted AddressSanitizer (硬件辅助低内存开销ASan): https://clang.llvm.org/docs/HardwareAssistedAddressSanitizer.html
+    - RealtimeSanitizer (实时线程阻塞调用检测): https://clang.llvm.org/docs/RealtimeSanitizer.html
+    - TypeSanitizer (严格别名违规检测): https://clang.llvm.org/docs/TypeSanitizer.html
+    - ConcurrencySanitizer (CPU/GPU 并发检测): https://clang.llvm.org/docs/ConcurrencySanitizer.html
+    - DataFlowSanitizer (动态数据流分析): https://clang.llvm.org/docs/DataFlowSanitizer.html
+    - Clang 文档总览: https://clang.llvm.org/docs/
+    - 历史归档仓库 (已停更): https://github.com/google/sanitizers
 - cmake
     - [建议] Effective Modern CMake: https://gist.github.com/mbinna/c61dbb39bca0e4fb7d1f73b0d66a4fd1
     - [建议] 使用unity build: 如set(CMAKE_UNITY_BUILD ON)加速编译
-    - 加速技术 https://onqtam.comf/programming/2019-12-20-pch-unity-cmake-3-16/
+    - 加速技术 https://onqtam.com/programming/2019-12-20-pch-unity-cmake-3-16/
     - https://github.com/onqtam/awesome-cmake
 
 # 参考
