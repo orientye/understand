@@ -154,6 +154,9 @@
     - DataFlowSanitizer (动态数据流分析): https://clang.llvm.org/docs/DataFlowSanitizer.html
     - Clang 文档总览: https://clang.llvm.org/docs/
     - 历史归档仓库 (已停更): https://github.com/google/sanitizers
+- Fuzzing
+    - libFuzzer：https://llvm.org/docs/LibFuzzer.html
+    - OSS-Fuzz（Google 的持续 fuzzing 平台）：https://github.com/google/oss-fuzz
 - cmake
     - [建议] Effective Modern CMake: https://gist.github.com/mbinna/c61dbb39bca0e4fb7d1f73b0d66a4fd1
     - [建议] 使用unity build: 如set(CMAKE_UNITY_BUILD ON)加速编译
