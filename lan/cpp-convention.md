@@ -140,6 +140,8 @@
 - cpplint
     - [建议] cpplint标准比较严格，可以保持代码风格的一致性
     - [建议] 可以添加少量的filter，让所有检查通过
+- Static Analysis
+    - https://clang-analyzer.llvm.org/
 - Sanitizer
     - [建议] 建议在开发与 CI 阶段开启动态检测（注意 ASan、MSan、TSan 互斥，需分开构建）
     - AddressSanitizer (内存越界/UAF): https://clang.llvm.org/docs/AddressSanitizer.html
